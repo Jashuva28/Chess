@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    width: 100%;
+}
+.container{
+    border: 10px groove rgb(42, 145, 42);
+    width:640px;
+    margin: 0 auto;
+}
+.sub{
+    display: flex;
+    justify-content: center;
+}
+.child{
+    border: 1px solid ;
+    height: 80px;
+    width: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dark{
+    background-color: rgb(151, 64, 17);
+}
+.light{
+    background-color: rgb(218, 241, 218);
+}
+img{
+    margin: 0px auto;
+}
